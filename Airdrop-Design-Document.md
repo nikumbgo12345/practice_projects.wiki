@@ -3,6 +3,9 @@
 ## Frontend 
 ### Technology used angular 
 
+1. Login Page - User should be able to login with a unique id Mobile Numer or Email
+Check if signup required or OTP is enough
+
 ## Backend
 ### Technology used go-based application using gin framework
 
